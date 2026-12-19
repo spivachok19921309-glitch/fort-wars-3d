@@ -1,0 +1,13 @@
+{
+  "name": "fort-wars-3d",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-19",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fort-wars-rooms",
+      "database_id": "aa5b29ba-cddb-4ef4-ae43-f892a1b74aa6"
+    }
+  ]
+}
